@@ -19,4 +19,9 @@
   <ItemGroup>
     <Content Include="**\*.cs" Exclude="$(DefaultItemExcludes);$(DefaultExcludesInProjectFolder)" Pack="true" PackagePath="contentFiles\cs\any\" BuildAction="Compile" />
   </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Core\RoslynGenerationHelpers.cs" />
+    <Compile Remove="Core\XmlSyntaxFactory.cs" />
+  </ItemGroup>
 </Project>

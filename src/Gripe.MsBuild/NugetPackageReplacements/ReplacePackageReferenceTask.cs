@@ -8,7 +8,7 @@ using System.Linq;
 using System.Text.Json;
 using Microsoft.Build.Framework;
 
-namespace DvResearch.MsBuild
+namespace Gripe.MsBuild.NugetPackageReplacements
 {
     /// <summary>
     /// MSBuild task that replaces suggests replacement of package references with their alternatives.

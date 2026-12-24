@@ -2,9 +2,9 @@
   <PropertyGroup>
     <QualityAssurancePackTasks_TFM Condition=" '$(MSBuildRuntimeType)' != 'Core' ">net472</QualityAssurancePackTasks_TFM>
     <QualityAssurancePackTasks_TFM Condition=" '$(MSBuildRuntimeType)' == 'Core' ">net10.0</QualityAssurancePackTasks_TFM>
-    <QualityAssurancePackTasks_Assembly Condition="'$(QualityAssurancePackTasks_Assembly)' == ''">$(MSBuildThisFileDirectory)../tasks/$(QualityAssurancePackTasks_TFM)/Dhgms.QualityAssurancePack.dll</QualityAssurancePackTasks_Assembly>
+    <QualityAssurancePackTasks_Assembly Condition="'$(QualityAssurancePackTasks_Assembly)' == ''">$(MSBuildThisFileDirectory)../tasks/$(QualityAssurancePackTasks_TFM)/Gripe.MsBuild.dll</QualityAssurancePackTasks_Assembly>
   </PropertyGroup>
-    <UsingTask TaskName="Dhgms.QualityAssurancePack.Features.CheckProjectOutputType.GetProjectOutputTypeTask"
+    <UsingTask TaskName="Gripe.MsBuild.CheckProjectOutputType.GetProjectOutputTypeTask"
              AssemblyFile="$(QualityAssurancePackTasks_Assembly)" 
              Condition="Exists('$(QualityAssurancePackTasks_Assembly)')" />
 

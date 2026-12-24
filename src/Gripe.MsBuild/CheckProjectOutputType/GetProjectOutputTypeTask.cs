@@ -7,7 +7,7 @@ using System.Collections.Generic;
 using Microsoft.Build.Evaluation;
 using Microsoft.Build.Framework;
 
-namespace Dhgms.QualityAssurancePack.Features.CheckProjectOutputType
+namespace Gripe.MsBuild.CheckProjectOutputType
 {
     /// <summary>
     /// MSBuild task that loads a project file and retrieves its OutputType property.

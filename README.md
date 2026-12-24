@@ -1,6 +1,6 @@
 # Gripe
 
-Gripe is a collection of developer-facing components for applying code quality checks across .NET solutions. The repository currently exposes six main consumption points:
+Gripe is a collection of developer-facing components for applying code quality checks across .NET solutions. The repository currently exposes seven main consumption points:
 
 ## Mission statement
 
@@ -12,6 +12,7 @@ Gripe exists to improve the developer experience in .NET by making quality check
 4. MSBuild rules and tasks for enforcing build-time quality conventions.
 5. A Quality Assurance Pack that bundles analyzers and MSBuild checks into a single package.
 6. A TestAssurancePack for xUnit on Microsoft Testing Platform v2.
+7. A source-only package intended for Roslyn source generation helpers.
 
 ## Components
 
@@ -23,6 +24,7 @@ Gripe exists to improve the developer experience in .NET by making quality check
 | MSBuild rules and tasks | `Gripe.MsBuild` | Imports build targets and custom tasks that enforce repository and packaging conventions. |
 | Quality Assurance Pack | `Gripe.QualityAssurancePack` | Central package for applying Gripe analyzers plus MSBuild quality checks to a codebase. |
 | TestAssurancePack | `Gripe.TestAssurancePack.XUnit` | Central package for unit testing with xUnit using Microsoft Testing Platform v2. |
+| Source generation helpers | `Gripe.Talkeetna.Generation` | Source-only package for Roslyn source generation helpers; no helper APIs are included yet. |
 
 ## 1. Roslyn analyzers
 

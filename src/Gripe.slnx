@@ -16,6 +16,7 @@
   <Project Path="Gripe.QualityAssurancePack.Github/Gripe.QualityAssurancePack.Github.csproj" Id="dee75980-deb1-4d32-ae89-4b8f21be77ef" />
   <Project Path="Gripe.QualityAssurancePack/Gripe.QualityAssurancePack.csproj" />
   <Project Path="Gripe.SourceGenerator/Gripe.SourceGenerator.csproj" />
+  <Project Path="Gripe.Talkeetna.Generation/Gripe.Talkeetna.Generation.csproj" />
   <Project Path="Gripe.TestAssurancePack.GithubActions/Gripe.TestAssurancePack.GithubActions.csproj" Id="e54cdb08-58d2-4a5f-9baf-3c0800abd5b6" />
   <Project Path="Gripe.TestAssurancePack.XUnit/Gripe.TestAssurancePack.XUnit.csproj" Id="f36ff145-5f42-479b-8905-46a47f39fae7" />
 </Solution>

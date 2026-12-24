@@ -68,8 +68,8 @@ namespace Gripe.MsBuild.NugetPackageReplacements
                 return true;
             }
 
-            // Load the deprecated packages and their replacements from the JSON file
-            var replacementMappings = LoadDeprecatedPackages(JsonFilePath!);
+            // Load the packages and their alternative replacements from the JSON file
+            var replacementMappings = LoadAlternativePackages(JsonFilePath!);
             if (replacementMappings.Count < 1)
             {
                 Log.LogMessage(
@@ -85,14 +85,14 @@ namespace Gripe.MsBuild.NugetPackageReplacements
                         packageName,
                         out var alternative))
                 {
-                    Log.LogWarning($"The package '{packageName}' is deprecated. Consider using '{alternative}' instead.");
+                    Log.LogWarning($"The package '{packageName}' can be replaced by '{alternative}' instead.");
                 }
             }
 
             return true;
         }
 
-        private Dictionary<string, string> LoadDeprecatedPackages(string jsonFilePath)
+        private Dictionary<string, string> LoadAlternativePackages(string jsonFilePath)
         {
             var json = _fileSystem.File.ReadAllText(jsonFilePath);
             var jsonData = JsonSerializer.Deserialize<Dictionary<string, List<Dictionary<string, string>>>>(json);
